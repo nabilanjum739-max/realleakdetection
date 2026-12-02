@@ -22,6 +22,12 @@ on:
         description: "Town slug, e.g. katy (lowercase, hyphens)"
         required: true
         type: string
+      mode:
+        description: "generate = full Groq generation; reuse-draft = re-validate the stored draft with ZERO Groq calls"
+        required: false
+        type: choice
+        options: [generate, reuse-draft]
+        default: generate
 
 jobs:
   build-page:
@@ -56,6 +62,7 @@ jobs:
           python scripts/generate.py
           --metro "${{ inputs.metro }}"
           --town "${{ inputs.town }}"
+          ${{ inputs.mode == 'reuse-draft' && '--reuse-draft' || '' }}
 
       - name: Validation gate (17 checks — fail stops the job)
         run: >

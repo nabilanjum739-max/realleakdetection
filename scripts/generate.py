@@ -2152,16 +2152,56 @@ def repair_article(html: str, row: dict, siblings: list[dict],
     return html
 
 
+def _reuse_stored_draft(html: str, metro: str, town: str) -> str:
+    """Zero-Groq path: take the stored draft as-is and run ONLY the
+    deterministic ceiling backstop (no LLM calls at all), returning
+    it ready for the validation gate. For re-validating a draft that
+    already passed every content check — e.g. run #20's 4,166-word
+    El Paso draft after the gate band was loosened to 4,500 (run #20
+    failed only check 12 at the old 4,100 cap)."""
+    return _enforce_ceiling(html, metro, town)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--metro", required=True)
     ap.add_argument("--town", required=True)
     ap.add_argument("--model", default=os.environ.get("GROQ_MODEL") or DEFAULT_MODEL,
                     help="Groq model id (env GROQ_MODEL overrides default)")
+    ap.add_argument("--reuse-draft", action="store_true",
+                    help="skip Groq entirely: re-validate the stored "
+                         "draft (deterministic ceiling trim only)")
     args = ap.parse_args()
 
     sb = get_supabase()
     row = get_town_row(sb, args.metro, args.town)
+
+    # Zero-Groq reuse (Dec 2): the stored draft already passed every
+    # content check and failed only the old word ceiling, which has
+    # since been loosened. Re-store it through the deterministic
+    # ceiling backstop and let the validation gate judge it — no
+    # Groq call is made anywhere on this path.
+    if args.reuse_draft:
+        html = row.get("page_html") or ""
+        if not html.strip():
+            print("REUSE-DRAFT: no stored draft for this town — "
+                  "run a normal generation first", file=sys.stderr)
+            raise SystemExit(1)
+        omission = row.get("omission_log")
+        if not isinstance(omission, dict):
+            omission = {}
+        print(f"reusing stored draft for {row['town']} ({args.metro}) "
+              f"— zero Groq calls")
+        html = _reuse_stored_draft(html, args.metro, args.town)
+        sb.table("towns").update({
+            "page_html": html,
+            "omission_log": omission,
+            "page_status": "draft",
+        }).eq("id", row["id"]).execute()
+        words = len(re.findall(r"\w+", re.sub(r"<[^>]+>", " ", html)))
+        print(f"stored draft: ~{words} words (reused, no Groq)")
+        return
+
     print(f"generating {row['town']} ({args.metro}) with {args.model} …")
 
     # The model occasionally returns an unusable reply (run #16:
