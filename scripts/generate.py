@@ -817,7 +817,7 @@ def expand_faq_answer(faq: dict, lo: int, hi: int, row: dict,
 # ---------------------------------------------------------------------
 BATCH_SEC_SIZE = 3
 BATCH_FAQ_SIZE = 6
-REPAIR_PACE_S = 4            # pause between repair-pass Groq calls
+REPAIR_PACE_S = 7            # pause between repair-pass Groq calls (Groq free tier drops to 10 req/min on Dec 14, 2026 — 7s spacing stays under it)
 
 
 def _parse_marked_blocks(text: str, tag: str, count: int) -> dict:
