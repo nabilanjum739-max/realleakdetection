@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-16T12:57:52Z",
-  "forecast_date": "2026-12-16",
-  "forecast_night": "Night of Dec 16, 2026 (6pm-9am Central)",
+  "generated_at_utc": "2026-12-17T07:53:40Z",
+  "forecast_date": "2026-12-17",
+  "forecast_night": "Night of Dec 17, 2026 (6pm-9am Central)",
   "source": "Open-Meteo forecast API (https://open-meteo.com)",
   "timezone": "America/Chicago",
   "window": "18:00-09:00 local, inclusive",
@@ -9,17 +9,17 @@
     "abernathy": {
       "town": "Abernathy",
       "metro": "Lubbock",
-      "low_f": 19.3,
-      "freeze_hours": 11,
-      "hard_freeze_hours": 2,
-      "hard_freeze": true,
-      "band": "high",
+      "low_f": 31.3,
+      "freeze_hours": 3,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
+      "band": "watch",
       "readings": 16
     },
     "alamo": {
       "town": "Alamo",
       "metro": "McAllen",
-      "low_f": 54.3,
+      "low_f": 54.2,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -29,7 +29,7 @@
     "alamo-heights": {
       "town": "Alamo Heights",
       "metro": "San Antonio",
-      "low_f": 42.3,
+      "low_f": 36.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -39,7 +39,7 @@
     "alice": {
       "town": "Alice",
       "metro": "Corpus Christi",
-      "low_f": 43.3,
+      "low_f": 40.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -49,7 +49,7 @@
     "allen": {
       "town": "Allen",
       "metro": "Dallas",
-      "low_f": 38.8,
+      "low_f": 32.6,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -59,8 +59,8 @@
     "amarillo": {
       "town": "Amarillo",
       "metro": "Amarillo",
-      "low_f": 22.4,
-      "freeze_hours": 11,
+      "low_f": 25.9,
+      "freeze_hours": 5,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -69,8 +69,8 @@
     "anthony": {
       "town": "Anthony",
       "metro": "El Paso",
-      "low_f": 27.3,
-      "freeze_hours": 3,
+      "low_f": 27.8,
+      "freeze_hours": 2,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -79,7 +79,7 @@
     "aransas-pass": {
       "town": "Aransas Pass",
       "metro": "Corpus Christi",
-      "low_f": 49.7,
+      "low_f": 51.2,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -89,7 +89,7 @@
     "arlington": {
       "town": "Arlington",
       "metro": "Fort Worth",
-      "low_f": 39.0,
+      "low_f": 35.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -99,7 +99,7 @@
     "bedford": {
       "town": "Bedford",
       "metro": "Fort Worth",
-      "low_f": 38.5,
+      "low_f": 33.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -109,7 +109,7 @@
     "boerne": {
       "town": "Boerne",
       "metro": "San Antonio",
-      "low_f": 37.8,
+      "low_f": 35.1,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -119,8 +119,8 @@
     "borger": {
       "town": "Borger",
       "metro": "Amarillo",
-      "low_f": 26.1,
-      "freeze_hours": 9,
+      "low_f": 26.5,
+      "freeze_hours": 5,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -129,7 +129,7 @@
     "buda": {
       "town": "Buda",
       "metro": "Austin",
-      "low_f": 39.1,
+      "low_f": 35.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -139,7 +139,7 @@
     "burleson": {
       "town": "Burleson",
       "metro": "Fort Worth",
-      "low_f": 37.1,
+      "low_f": 32.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -149,8 +149,8 @@
     "canutillo": {
       "town": "Canutillo",
       "metro": "El Paso",
-      "low_f": 23.4,
-      "freeze_hours": 8,
+      "low_f": 24.1,
+      "freeze_hours": 6,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -159,8 +159,8 @@
     "canyon": {
       "town": "Canyon",
       "metro": "Amarillo",
-      "low_f": 21.8,
-      "freeze_hours": 12,
+      "low_f": 25.9,
+      "freeze_hours": 9,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -169,7 +169,7 @@
     "carrollton": {
       "town": "Carrollton",
       "metro": "Dallas",
-      "low_f": 38.8,
+      "low_f": 32.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -179,7 +179,7 @@
     "cedar-park": {
       "town": "Cedar Park",
       "metro": "Austin",
-      "low_f": 38.5,
+      "low_f": 36.4,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -189,7 +189,7 @@
     "cibolo": {
       "town": "Cibolo",
       "metro": "San Antonio",
-      "low_f": 42.4,
+      "low_f": 37.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -199,8 +199,8 @@
     "clint": {
       "town": "Clint",
       "metro": "El Paso",
-      "low_f": 24.0,
-      "freeze_hours": 6,
+      "low_f": 26.8,
+      "freeze_hours": 7,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -209,7 +209,7 @@
     "conroe": {
       "town": "Conroe",
       "metro": "Houston",
-      "low_f": 40.0,
+      "low_f": 36.2,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -219,7 +219,7 @@
     "converse": {
       "town": "Converse",
       "metro": "San Antonio",
-      "low_f": 41.0,
+      "low_f": 36.7,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -229,7 +229,7 @@
     "corpus-christi": {
       "town": "Corpus Christi",
       "metro": "Corpus Christi",
-      "low_f": 50.0,
+      "low_f": 52.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -239,7 +239,7 @@
     "cypress": {
       "town": "Cypress",
       "metro": "Houston",
-      "low_f": 39.7,
+      "low_f": 37.4,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -249,17 +249,17 @@
     "dalhart": {
       "town": "Dalhart",
       "metro": "Amarillo",
-      "low_f": 18.0,
-      "freeze_hours": 14,
-      "hard_freeze_hours": 6,
-      "hard_freeze": true,
+      "low_f": 24.2,
+      "freeze_hours": 8,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
       "band": "high",
       "readings": 16
     },
     "denton": {
       "town": "Denton",
       "metro": "Dallas",
-      "low_f": 37.3,
+      "low_f": 33.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -269,7 +269,7 @@
     "donna": {
       "town": "Donna",
       "metro": "McAllen",
-      "low_f": 54.9,
+      "low_f": 53.8,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -279,7 +279,7 @@
     "dripping-springs": {
       "town": "Dripping Springs",
       "metro": "Austin",
-      "low_f": 38.4,
+      "low_f": 34.8,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -289,8 +289,8 @@
     "dumas": {
       "town": "Dumas",
       "metro": "Amarillo",
-      "low_f": 24.6,
-      "freeze_hours": 12,
+      "low_f": 26.4,
+      "freeze_hours": 4,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -299,7 +299,7 @@
     "edinburg": {
       "town": "Edinburg",
       "metro": "McAllen",
-      "low_f": 53.8,
+      "low_f": 52.8,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -309,8 +309,8 @@
     "el-paso": {
       "town": "El Paso",
       "metro": "El Paso",
-      "low_f": 31.8,
-      "freeze_hours": 1,
+      "low_f": 31.7,
+      "freeze_hours": 2,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "watch",
@@ -319,7 +319,7 @@
     "euless": {
       "town": "Euless",
       "metro": "Fort Worth",
-      "low_f": 37.0,
+      "low_f": 33.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -329,7 +329,7 @@
     "fabens": {
       "town": "Fabens",
       "metro": "El Paso",
-      "low_f": 24.9,
+      "low_f": 25.8,
       "freeze_hours": 7,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -339,7 +339,7 @@
     "frisco": {
       "town": "Frisco",
       "metro": "Dallas",
-      "low_f": 36.7,
+      "low_f": 36.2,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -349,17 +349,17 @@
     "fritch": {
       "town": "Fritch",
       "metro": "Amarillo",
-      "low_f": 25.0,
-      "freeze_hours": 10,
+      "low_f": 31.6,
+      "freeze_hours": 1,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
-      "band": "high",
+      "band": "watch",
       "readings": 16
     },
     "garland": {
       "town": "Garland",
       "metro": "Dallas",
-      "low_f": 37.6,
+      "low_f": 33.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -369,7 +369,7 @@
     "georgetown": {
       "town": "Georgetown",
       "metro": "Austin",
-      "low_f": 39.6,
+      "low_f": 34.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -379,7 +379,7 @@
     "grand-prairie": {
       "town": "Grand Prairie",
       "metro": "Fort Worth",
-      "low_f": 39.7,
+      "low_f": 33.6,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -389,7 +389,7 @@
     "grapevine": {
       "town": "Grapevine",
       "metro": "Fort Worth",
-      "low_f": 39.1,
+      "low_f": 33.1,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -399,17 +399,17 @@
     "hereford": {
       "town": "Hereford",
       "metro": "Amarillo",
-      "low_f": 18.9,
-      "freeze_hours": 13,
-      "hard_freeze_hours": 3,
-      "hard_freeze": true,
+      "low_f": 26.1,
+      "freeze_hours": 6,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
       "band": "high",
       "readings": 16
     },
     "hidalgo": {
       "town": "Hidalgo",
       "metro": "McAllen",
-      "low_f": 54.5,
+      "low_f": 53.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -419,17 +419,17 @@
     "horizon-city": {
       "town": "Horizon City",
       "metro": "El Paso",
-      "low_f": 28.0,
-      "freeze_hours": 6,
+      "low_f": 30.6,
+      "freeze_hours": 3,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
-      "band": "high",
+      "band": "watch",
       "readings": 16
     },
     "humble": {
       "town": "Humble",
       "metro": "Houston",
-      "low_f": 41.4,
+      "low_f": 33.1,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -439,17 +439,17 @@
     "idalou": {
       "town": "Idalou",
       "metro": "Lubbock",
-      "low_f": 20.0,
-      "freeze_hours": 11,
-      "hard_freeze_hours": 1,
-      "hard_freeze": true,
+      "low_f": 27.8,
+      "freeze_hours": 4,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
       "band": "high",
       "readings": 16
     },
     "ingleside": {
       "town": "Ingleside",
       "metro": "Corpus Christi",
-      "low_f": 47.8,
+      "low_f": 45.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -459,7 +459,7 @@
     "irving": {
       "town": "Irving",
       "metro": "Dallas",
-      "low_f": 38.9,
+      "low_f": 32.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -469,7 +469,7 @@
     "katy": {
       "town": "Katy",
       "metro": "Houston",
-      "low_f": 39.8,
+      "low_f": 35.6,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -479,7 +479,7 @@
     "keller": {
       "town": "Keller",
       "metro": "Fort Worth",
-      "low_f": 35.7,
+      "low_f": 32.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -489,7 +489,7 @@
     "kyle": {
       "town": "Kyle",
       "metro": "Austin",
-      "low_f": 40.3,
+      "low_f": 36.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -499,7 +499,7 @@
     "lakeway": {
       "town": "Lakeway",
       "metro": "Austin",
-      "low_f": 37.1,
+      "low_f": 34.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -509,7 +509,7 @@
     "league-city": {
       "town": "League City",
       "metro": "Houston",
-      "low_f": 41.2,
+      "low_f": 40.0,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -519,7 +519,7 @@
     "leander": {
       "town": "Leander",
       "metro": "Austin",
-      "low_f": 37.2,
+      "low_f": 35.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -529,7 +529,7 @@
     "leon-valley": {
       "town": "Leon Valley",
       "metro": "San Antonio",
-      "low_f": 43.1,
+      "low_f": 37.7,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -539,37 +539,37 @@
     "levelland": {
       "town": "Levelland",
       "metro": "Lubbock",
-      "low_f": 23.8,
-      "freeze_hours": 12,
-      "hard_freeze_hours": 0,
-      "hard_freeze": false,
-      "band": "high",
-      "readings": 16
-    },
-    "lewisville": {
-      "town": "Lewisville",
-      "metro": "Dallas",
-      "low_f": 40.1,
+      "low_f": 33.7,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "low",
       "readings": 16
     },
+    "lewisville": {
+      "town": "Lewisville",
+      "metro": "Dallas",
+      "low_f": 31.6,
+      "freeze_hours": 2,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
+      "band": "watch",
+      "readings": 16
+    },
     "littlefield": {
       "town": "Littlefield",
       "metro": "Lubbock",
-      "low_f": 24.5,
-      "freeze_hours": 12,
+      "low_f": 33.4,
+      "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
-      "band": "high",
+      "band": "low",
       "readings": 16
     },
     "live-oak": {
       "town": "Live Oak",
       "metro": "San Antonio",
-      "low_f": 39.9,
+      "low_f": 35.0,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -579,17 +579,17 @@
     "lubbock": {
       "town": "Lubbock",
       "metro": "Lubbock",
-      "low_f": 18.2,
-      "freeze_hours": 11,
-      "hard_freeze_hours": 2,
-      "hard_freeze": true,
-      "band": "high",
+      "low_f": 32.6,
+      "freeze_hours": 0,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
+      "band": "low",
       "readings": 16
     },
     "mansfield": {
       "town": "Mansfield",
       "metro": "Fort Worth",
-      "low_f": 39.0,
+      "low_f": 32.7,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -599,7 +599,7 @@
     "mathis": {
       "town": "Mathis",
       "metro": "Corpus Christi",
-      "low_f": 43.2,
+      "low_f": 41.6,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -609,7 +609,7 @@
     "mcallen": {
       "town": "McAllen",
       "metro": "McAllen",
-      "low_f": 54.6,
+      "low_f": 54.8,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -619,17 +619,17 @@
     "mckinney": {
       "town": "McKinney",
       "metro": "Dallas",
-      "low_f": 38.2,
-      "freeze_hours": 0,
+      "low_f": 30.2,
+      "freeze_hours": 4,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
-      "band": "low",
+      "band": "high",
       "readings": 16
     },
     "mercedes": {
       "town": "Mercedes",
       "metro": "McAllen",
-      "low_f": 53.3,
+      "low_f": 52.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -639,7 +639,7 @@
     "mission": {
       "town": "Mission",
       "metro": "McAllen",
-      "low_f": 54.5,
+      "low_f": 53.4,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -649,7 +649,7 @@
     "new-braunfels": {
       "town": "New Braunfels",
       "metro": "San Antonio",
-      "low_f": 39.0,
+      "low_f": 36.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -659,7 +659,7 @@
     "north-richland-hills": {
       "town": "North Richland Hills",
       "metro": "Fort Worth",
-      "low_f": 37.8,
+      "low_f": 33.0,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -669,8 +669,8 @@
     "pampa": {
       "town": "Pampa",
       "metro": "Amarillo",
-      "low_f": 23.3,
-      "freeze_hours": 10,
+      "low_f": 29.5,
+      "freeze_hours": 5,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -679,7 +679,7 @@
     "pasadena": {
       "town": "Pasadena",
       "metro": "Houston",
-      "low_f": 41.2,
+      "low_f": 38.4,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -689,7 +689,7 @@
     "pearland": {
       "town": "Pearland",
       "metro": "Houston",
-      "low_f": 42.7,
+      "low_f": 38.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -699,8 +699,8 @@
     "perryton": {
       "town": "Perryton",
       "metro": "Amarillo",
-      "low_f": 30.8,
-      "freeze_hours": 12,
+      "low_f": 26.5,
+      "freeze_hours": 11,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -709,7 +709,7 @@
     "pflugerville": {
       "town": "Pflugerville",
       "metro": "Austin",
-      "low_f": 41.4,
+      "low_f": 36.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -719,7 +719,7 @@
     "pharr": {
       "town": "Pharr",
       "metro": "McAllen",
-      "low_f": 52.3,
+      "low_f": 54.6,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -729,27 +729,27 @@
     "plainview": {
       "town": "Plainview",
       "metro": "Lubbock",
-      "low_f": 19.1,
-      "freeze_hours": 10,
-      "hard_freeze_hours": 2,
-      "hard_freeze": true,
-      "band": "high",
-      "readings": 16
-    },
-    "plano": {
-      "town": "Plano",
-      "metro": "Dallas",
-      "low_f": 39.2,
+      "low_f": 33.7,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "low",
       "readings": 16
     },
+    "plano": {
+      "town": "Plano",
+      "metro": "Dallas",
+      "low_f": 31.7,
+      "freeze_hours": 1,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
+      "band": "watch",
+      "readings": 16
+    },
     "port-aransas": {
       "town": "Port Aransas",
       "metro": "Corpus Christi",
-      "low_f": 51.8,
+      "low_f": 53.0,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -759,7 +759,7 @@
     "portland": {
       "town": "Portland",
       "metro": "Corpus Christi",
-      "low_f": 46.5,
+      "low_f": 47.4,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -769,17 +769,17 @@
     "ralls": {
       "town": "Ralls",
       "metro": "Lubbock",
-      "low_f": 20.8,
-      "freeze_hours": 9,
+      "low_f": 32.3,
+      "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
-      "band": "high",
+      "band": "low",
       "readings": 16
     },
     "richardson": {
       "town": "Richardson",
       "metro": "Dallas",
-      "low_f": 39.8,
+      "low_f": 33.1,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -789,7 +789,7 @@
     "robstown": {
       "town": "Robstown",
       "metro": "Corpus Christi",
-      "low_f": 46.2,
+      "low_f": 43.1,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -799,7 +799,7 @@
     "rockport": {
       "town": "Rockport",
       "metro": "Corpus Christi",
-      "low_f": 48.4,
+      "low_f": 52.0,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -809,7 +809,7 @@
     "round-rock": {
       "town": "Round Rock",
       "metro": "Austin",
-      "low_f": 41.2,
+      "low_f": 35.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -819,8 +819,8 @@
     "san-elizario": {
       "town": "San Elizario",
       "metro": "El Paso",
-      "low_f": 22.1,
-      "freeze_hours": 9,
+      "low_f": 25.9,
+      "freeze_hours": 7,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -829,7 +829,7 @@
     "san-juan": {
       "town": "San Juan",
       "metro": "McAllen",
-      "low_f": 54.0,
+      "low_f": 53.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -839,7 +839,7 @@
     "san-marcos": {
       "town": "San Marcos",
       "metro": "Austin",
-      "low_f": 40.4,
+      "low_f": 36.8,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -849,7 +849,7 @@
     "schertz": {
       "town": "Schertz",
       "metro": "San Antonio",
-      "low_f": 41.2,
+      "low_f": 35.8,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -859,7 +859,7 @@
     "selma": {
       "town": "Selma",
       "metro": "San Antonio",
-      "low_f": 40.3,
+      "low_f": 35.9,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -869,17 +869,17 @@
     "shallowater": {
       "town": "Shallowater",
       "metro": "Lubbock",
-      "low_f": 18.2,
-      "freeze_hours": 12,
-      "hard_freeze_hours": 2,
-      "hard_freeze": true,
+      "low_f": 29.2,
+      "freeze_hours": 4,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
       "band": "high",
       "readings": 16
     },
     "sinton": {
       "town": "Sinton",
       "metro": "Corpus Christi",
-      "low_f": 42.8,
+      "low_f": 41.8,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -889,18 +889,18 @@
     "slaton": {
       "town": "Slaton",
       "metro": "Lubbock",
-      "low_f": 21.5,
-      "freeze_hours": 9,
+      "low_f": 33.1,
+      "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
-      "band": "high",
+      "band": "low",
       "readings": 16
     },
     "socorro": {
       "town": "Socorro",
       "metro": "El Paso",
-      "low_f": 24.9,
-      "freeze_hours": 7,
+      "low_f": 27.6,
+      "freeze_hours": 6,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -909,7 +909,7 @@
     "southlake": {
       "town": "Southlake",
       "metro": "Fort Worth",
-      "low_f": 37.4,
+      "low_f": 32.1,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -919,7 +919,7 @@
     "spring": {
       "town": "Spring",
       "metro": "Houston",
-      "low_f": 39.7,
+      "low_f": 34.1,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -929,7 +929,7 @@
     "sugar-land": {
       "town": "Sugar Land",
       "metro": "Houston",
-      "low_f": 40.7,
+      "low_f": 38.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -939,7 +939,7 @@
     "the-woodlands": {
       "town": "The Woodlands",
       "metro": "Houston",
-      "low_f": 40.0,
+      "low_f": 36.3,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -949,17 +949,17 @@
     "tulia": {
       "town": "Tulia",
       "metro": "Amarillo",
-      "low_f": 18.6,
-      "freeze_hours": 12,
-      "hard_freeze_hours": 2,
-      "hard_freeze": true,
-      "band": "high",
+      "low_f": 31.8,
+      "freeze_hours": 1,
+      "hard_freeze_hours": 0,
+      "hard_freeze": false,
+      "band": "watch",
       "readings": 16
     },
     "universal-city": {
       "town": "Universal City",
       "metro": "San Antonio",
-      "low_f": 41.8,
+      "low_f": 36.5,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -969,17 +969,17 @@
     "vinton": {
       "town": "Vinton",
       "metro": "El Paso",
-      "low_f": 24.5,
-      "freeze_hours": 5,
+      "low_f": 28.2,
+      "freeze_hours": 2,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
-      "band": "high",
+      "band": "watch",
       "readings": 16
     },
     "weslaco": {
       "town": "Weslaco",
       "metro": "McAllen",
-      "low_f": 55.8,
+      "low_f": 54.1,
       "freeze_hours": 0,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
@@ -989,8 +989,8 @@
     "westway": {
       "town": "Westway",
       "metro": "El Paso",
-      "low_f": 23.9,
-      "freeze_hours": 5,
+      "low_f": 27.6,
+      "freeze_hours": 2,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
       "band": "high",
@@ -999,11 +999,11 @@
     "wolfforth": {
       "town": "Wolfforth",
       "metro": "Lubbock",
-      "low_f": 21.1,
-      "freeze_hours": 11,
+      "low_f": 31.8,
+      "freeze_hours": 1,
       "hard_freeze_hours": 0,
       "hard_freeze": false,
-      "band": "high",
+      "band": "watch",
       "readings": 16
     }
   }
